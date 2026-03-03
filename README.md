@@ -75,8 +75,8 @@ GEMINI_MODEL=gemini-2.5-pro
 
 # Nokia Network as Code (RapidAPI)
 RAPIDAPI_KEY=tu_rapidapi_key
-RAPIDAPI_HOST=network-as-code.nokia.rapidapi.com
-MCP_GATEWAY_URL=https://mcp-eu.rapidapi.com
+RAPIDAPI_HOST=network-as-code.device.example.com
+MCP_GATEWAY_URL=https://mcp-eu.example.com
 
 # Servidor
 PORT=3001
