@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "RapidAPI Hub - Network as Code": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://mcp-eu.rapidapi.com",
+        "--header",
+        "x-api-host: network-as-code.nokia.rapidapi.com",
+        "--header",
+        "x-api-key: 6c4b9c01c0msh91d92f1ff887516p1fa2a4jsn46f300a69fe3"
+      ]
+    }
+  }
+}
